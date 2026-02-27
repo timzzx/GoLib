@@ -27,5 +27,5 @@
 
 ### archive 归档
 
-[tar](lib/archive/tar/tar.go?_blank) 只归档不压缩<br />
-[zip](lib/archive/zip/zip.go?_blank) 归档默认压缩也可以不压缩<br />
+[tar](lib/archive/tar/tar.go) 归档不压缩<br />
+[zip](lib/archive/zip/zip.go) 归档默认压缩，可以不压缩<br />
